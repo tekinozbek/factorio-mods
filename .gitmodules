@@ -1,0 +1,18 @@
+[submodule "friday-facts-that-never-were"]
+	path = friday-facts-that-never-were
+	url = https://github.com/tekinozbek/friday-facts-that-never-were.git
+[submodule "macroprocessor"]
+	path = macroprocessor
+	url = https://github.com/tekinozbek/macroprocessor.git
+[submodule "otto"]
+	path = otto
+	url = https://github.com/tekinozbek/otto.git
+[submodule "surveyor"]
+	path = surveyor
+	url = https://github.com/tekinozbek/surveyor.git
+[submodule "well-well-well"]
+	path = well-well-well
+	url = https://github.com/tekinozbek/well-well-well.git
+[submodule "biter-settings"]
+	path = biter-settings
+	url = https://github.com/tekinozbek/biter-settings.git
