@@ -36,14 +36,69 @@ where the two differ.
 10. **Work locally.** Do all work in the repos on the owner's computer. Don't build or change things
     in a cloud environment of your own, or in a cloud copy of a repo. The tests that GitHub Actions
     runs on every push are fine.
+11. **`factorio-mods` only points to commits on a mod's `main`.** Never commit a submodule pointer to a
+    commit that is only on `experimental`. While you work on `experimental`, `git status` here shows
+    the mod as modified. That is normal, so leave it. Update the pointer after a release, when `main`
+    has the commit.
+
+## Writing for players
+
+Write like a mod author explaining the mod to another player.
+
+### Words and sentences
+
+- Use Factorio's words and the exact names of buttons, settings and other controls.
+- Give each thing one name and stick to it across the mod, README and changelog. Repeating a
+  word is fine. Don't switch to a synonym just for variety.
+- Prefer common words like "use", "choose", "change", "get" and "show" when they mean the same
+  as "utilize", "select", "modify", "obtain" and "display". Don't invent technical terms.
+- Put the useful information first. Use short sentences, active verbs and contractions where
+  they sound natural. Vary the sentence length so the text reads smoothly.
+- Skip obvious explanations, filler, marketing language, forced enthusiasm and reassurance.
+  Don't add a closing sentence just to round off a paragraph.
+- Avoid rhetorical questions, artificial contrasts, em dashes and repeated lists of three.
+  A simple statement rarely needs a heading of its own.
+
+### In-game text
+
+- A status says what's happening. Keep common messages short. Players see them many times.
+- A warning says what's wrong and, when possible, how to fix it. Name the button or setting
+  the player needs. Don't blame the player or make the problem sound worse than it is.
+- A tooltip explains what a setting does or what changes when the player uses it. Skip what
+  the label already tells them.
+- Keep useful details when shortening text. Only promise what the code actually does.
+
+| Wordy | Plain |
+| --- | --- |
+| This train is currently operating in manual mode. | This train is in manual mode. |
+| The requested quantity exceeds the available capacity. | You want 500, but only 300 will fit. |
+| This setting determines the minimum quantity required for dispatch. | Trains don't come for less. |
+
+Use examples like these only when the meaning fits and the game knows the details.
+
+### Documentation
+
+- Start with what the player wants to do. Show a small, realistic example when it explains
+  something better than a rule.
+- Explain the common case first. Cover exceptions where they matter. Leave out implementation
+  details the player doesn't need.
+- Write changelog entries about what changed for the player.
+
+### Before finishing
+
+Read each changed string where the player will see it. Would a person say it that way?
+Is it accurate, useful and consistent with the rest of the mod? Can you make it simpler
+without losing information?
+
+Leave good text alone. When suggesting a rewrite, name the specific problem it solves.
+"It sounds more polished" isn't enough.
 
 ## Factorio
 
 - Mod code must stay Lua 5.2-compatible (Factorio's Lua).
-- The game is Factorio 2.1 on Steam, in Steam's `steamapps/common/Factorio` folder.
-  The API docs are local, in that folder's `doc-html/`.
-- You can download headless Factorio for testing if you need it (rule 9). Prefer it to the Steam game,
-  unless you need to see the UI. Use the same version as the Steam game. It only runs on Linux, so
+- The game is Factorio 2.1. The API docs are local, in the `doc-html/` folder of the game's install.
+- You can download headless Factorio for testing if you need it (rule 9). Prefer it to the installed game,
+  unless you need to see the UI. Use the same version as the installed game. It only runs on Linux, so
   on Windows it needs WSL.
 
 ## Local development

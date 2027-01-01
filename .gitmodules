@@ -16,3 +16,9 @@
 [submodule "biter-settings"]
 	path = biter-settings
 	url = https://github.com/tekinozbek/biter-settings.git
+[submodule "macroprocessor-std-lib"]
+	path = macroprocessor-std-lib
+	url = https://github.com/tekinozbek/macroprocessor-std-lib.git
+[submodule "waybill"]
+	path = waybill
+	url = https://github.com/tekinozbek/waybill.git
